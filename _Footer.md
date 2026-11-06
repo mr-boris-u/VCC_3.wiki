@@ -1,0 +1,1 @@
+Copyright © 2026 Zombie Survival HQ. Released under the [MIT License](https://github.com/mr-boris-u/VCC_3/blob/main/LICENSE). · [🏠 Wiki Home](Home) · [📦 Repository](https://github.com/mr-boris-u/VCC_3)
